@@ -1,0 +1,102 @@
+
+Nó: 8034
+NR VALE DA BENCAO: 32 registros | Consumo total = 0.10097002314814815
+Q 112: 3 registros | Consumo total = 0.0018738811728395064
+AV REC EMAS Q 309: 1 registros | Consumo total = 0.0
+
+Nó: 2209
+Q 104 CJ 05: 2 registros | Consumo total = 0.008046720679012347
+AV V BENCAO Q 103: 1 registros | Consumo total = 0.0062279706790123466
+
+Nó: 2377
+AV V BENCAO Q 108: 5 registros | Consumo total = 0.10300925925925924
+Q 108 CJ 02: 3 registros | Consumo total = 0.010416666666666666
+Q 108 CJ 05: 2 registros | Consumo total = 0.01455023148148148
+
+Nó: 1158
+AV V BENCAO Q 103: 5 registros | Consumo total = 0.10929232253086421
+Q 103 CJ 21: 1 registros | Consumo total = 0.008928587962962963
+AV V BENCAO Q 102: 1 registros | Consumo total = 0.0
+
+Nó: 4811
+AV V BENCAO Q 109: 1 registros | Consumo total = 0.004960300925925926
+
+Nó: 4953
+Q 114 CJ 08: 5 registros | Consumo total = 0.03229718364197531
+Q 114 CJ 09: 2 registros | Consumo total = 0.011904783950617285
+AV V BENCAO Q 114: 1 registros | Consumo total = 0.0014329861111111112
+
+Nó: 4779
+Q 109 CJ 01: 5 registros | Consumo total = 0.022872569444444442
+Q 109 CJ 02: 5 registros | Consumo total = 0.024801543209876542
+AV V BENCAO Q 109: 1 registros | Consumo total = 0.012511033950617284
+
+Nó: 7628
+AV REC EMAS Q 105: 20 registros | Consumo total = 0.21558094135802472
+AV V BENCAO Q 105: 1 registros | Consumo total = 0.0071648919753086425
+
+Nó: 4712
+Q 105 CJ 06A: 8 registros | Consumo total = 0.03317905092592593
+AV V BENCAO Q 105: 3 registros | Consumo total = 0.0073302469135802465
+
+Nó: 4682
+Q 105 CJ 04: 2 registros | Consumo total = 0.007054668209876542
+AV V BENCAO Q 105: 1 registros | Consumo total = 0.003968248456790124
+
+Nó: 1883
+AV V BENCAO Q 101: 3 registros | Consumo total = 0.0028659722222222224
+Q 101 CJ 08: 1 registros | Consumo total = 0.003196643518518519
+
+Nó: 413
+Q 101 CJ 09A: 5 registros | Consumo total = 0.04668213734567901
+AV V BENCAO Q 101: 5 registros | Consumo total = 0.0022596836419753086
+
+Nó: 7937
+NR VALE DA BENCAO: 4 registros | Consumo total = 0.023864621913580245
+
+Nó: 7938
+AV REC EMAS Q 115: 19 registros | Consumo total = 0.049750192901234565
+AV V BENCAO Q 115: 11 registros | Consumo total = 0.061342592592592594
+NR VALE DA BENCAO: 8 registros | Consumo total = 0.028549382716049385
+AV V BENCAO Q 107: 1 registros | Consumo total = 0.0018738811728395064
+AV V BENCAO Q 116: 1 registros | Consumo total = 0.0038580246913580245
+AV V BENCAO Q 104: 1 registros | Consumo total = 0.0
+
+Nó: 7962
+NR VALE DA BENCAO: 3 registros | Consumo total = 0.013833757716049383
+
+Nó: 7963
+NR VALE DA BENCAO: 1 registros | Consumo total = 0.005787037037037037
+Q 508 CJ 14: 1 registros | Consumo total = 0.0025352623456790123
+
+Nó: 4980
+Q 113 CJ 13: 5 registros | Consumo total = 0.02739193672839506
+AV V BENCAO Q 113: 1 registros | Consumo total = 0.003251774691358024
+Q 113 CJ 14: 1 registros | Consumo total = 0.005456365740740741
+AV REC EMAS Q 113: 1 registros | Consumo total = 0.0
+
+Nó: 4765
+AV V BENCAO Q 106: 2 registros | Consumo total = 0.013227507716049382
+
+Nó: 2157
+AV V BENCAO Q 102: 1 registros | Consumo total = 0.002700617283950617
+
+Nó: 7913
+NR VALE DA BENCAO: 1 registros | Consumo total = 0.008046720679012345
+Q 510 CJ 21: 1 registros | Consumo total = 0.004354050925925926
+Q 117 CJ 27: 1 registros | Consumo total = 0.0008267361111111111
+
+Nó: 1884
+AV V BENCAO Q 101: 1 registros | Consumo total = 1.8724096064814815
+
+Nó: 394
+AV V BENCAO Q 105: 1 registros | Consumo total = 0.01140871913580247
+
+Nó: 830
+AV V BENCAO Q 105: 2 registros | Consumo total = 0.015955671296296294
+
+Nó: 4946
+Q 113 CJ 08: 3 registros | Consumo total = 0.0303681712962963
+AV V BENCAO Q 112: 2 registros | Consumo total = 0.011684297839506171
+AV V BENCAO Q 111: 2 registros | Consumo total = 0.009314351851851851
+AV REC EMAS Q 113: 1 registros | Consumo total = 0.0015432098765432098
